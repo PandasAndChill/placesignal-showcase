@@ -34,6 +34,11 @@ doesn't say what to fix. PlaceSignal answers the questions an insights or operat
 
 - **An executive summary** ("In short"), the key numbers with their change, and the findings, each with a hover note on
   exactly how it was found.
+- **Ask in plain words**: "Which brand has the lowest rating?", "and in Germany?", "over time". The answer is a sentence,
+  a chart and the table, and the controls under it let you rebuild the chart by hand. Every number is computed from the
+  reviews; a model, when one is running locally, only translates the question and can never write a number.
+- **Studies you come back to**: pin any answer to a named study. Each time you open it the answers are worked out again
+  and it tells you what moved since you saved them. Open the example study to see it on the demo data.
 - **A full report in six tabs**: what stands out, every star level and the trend, likes and dislikes in customers' own
   words, a competitor benchmark, and the best, weakest and fastest-falling places.
 - **Search anything** (⌘K): a place, a brand, a city. A place's page shows how it compares with its peers, what to fix
