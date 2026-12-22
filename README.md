@@ -76,13 +76,17 @@ Same app, same method, a different story in each. Each runs under two minutes.
 
 ## AI that costs nothing to run
 
-- **An open-source model on a laptop does the reading.** Qwen 2.5 (7B), running locally through Ollama, read 5,972 real
-  reviews of Paris restaurants. No AI subscription, no per-review fees, and the text never left the machine.
-- **Measured, not assumed.** On a benchmark of 200 real reviews it finds **79% of complaints, against 46%** for a
-  hand-written rule set, with the same precision (65%). It also over-counts complaints about price and atmosphere about
-  2×, so the app lets the model *read* and keeps every number computed by code. (The benchmark labels were drafted by a
-  larger AI model and are being checked by hand; I report it as a first estimate, not a final score.)
-- **It finds what nobody was tracking.** Asked what customers mention outside the standard topics, it surfaced heat and
+- **Open-source models on my own computers do the reading.** Qwen 3.8 (27B) on a Mac mini, through Ollama, read 8,960
+  Paris restaurant reviews and 9,693 European car-dealership reviews. No per-review fees, and the reading runs entirely
+  on my home network. (Two exceptions used Claude, a cloud model: it read the fast-food and fine-dining reviews, to save
+  time, and drafted the labels for the benchmark below.)
+- **Measured, not assumed.** On a benchmark of 200 real reviews it finds **87% of complaints, against 46%** for a
+  hand-written rule set, and 84% of what it flags is right (66% for rules). The small 7B model I started with found 77% at
+  71%, with the same instructions. Hand checks showed the small model filed general disappointment as price complaints, so
+  code now checks every model: a price complaint must mention money (its price over-count went from 2× to about right).
+  The model *reads*; every number is computed by code. (The benchmark labels were drafted by a larger AI model and partly
+  corrected by hand; I report it as an estimate, not a final score.)
+- **It finds what nobody was tracking.** Asked what customers mention outside the standard topics, the small model surfaced heat and
   missing air conditioning: only 19 reviews, but when it comes up the rating drops from 4.6★ to 3.1★. A small sample,
   so a lead to check rather than a conclusion, and one that is invisible in a fixed topic list.
 - **It writes the summary, and can't make numbers up.** A one-click summary for a manager, written by the local model.
