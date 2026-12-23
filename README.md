@@ -77,9 +77,9 @@ Same app, same method, a different story in each. Each runs under two minutes.
 ## AI that costs nothing to run
 
 - **Open-source models on my own computers do the reading.** Qwen 3.8 (27B) on a Mac mini, through Ollama, read 8,960
-  Paris restaurant reviews and 9,693 European car-dealership reviews. No per-review fees, and the reading runs entirely
+  Paris restaurant reviews and 14,688 European car-dealership reviews. No per-review fees, and the reading runs entirely
   on my home network. (Two exceptions used Claude, a cloud model: it read the fast-food and fine-dining reviews, to save
-  time, and drafted the labels for the benchmark below.)
+  time, and labelled two small samples to check the local model: the 200 reviews below and 50 dealership reviews.)
 - **Measured, not assumed.** On a benchmark of 200 real reviews it finds **87% of complaints, against 46%** for a
   hand-written rule set, and 84% of what it flags is right (66% for rules). The small 7B model I started with found 77% at
   71%, with the same instructions. Hand checks showed the small model filed general disappointment as price complaints, so
