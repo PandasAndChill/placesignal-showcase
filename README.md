@@ -1,8 +1,9 @@
 # PlaceSignal
 
-**Where customers are happy, where they aren't, and why.**
+**Which places to fix first, what to fix there, and how sure we can be.**
 
-PlaceSignal puts ratings and reviews on a map, finds what drives them, and shows the reviews behind every number.
+PlaceSignal is for chains with many branches. It compares places fairly, finds what customers there complain about, and shows
+the reviews behind every number.
 I built it on my own, end to end, to show how I take a business question from raw customer feedback to an answer
 a manager can act on.
 
@@ -12,7 +13,7 @@ a manager can act on.
 
 ▶ **[Try the app live](https://pandasandchill.github.io/placesignal-showcase/app/)** (best on a laptop) ·
 **[Watch the videos](https://pandasandchill.github.io/placesignal-showcase/)** (no download, no ads).
-The 3-minute walkthrough follows casual dining from the headline numbers to a single restaurant, then real places in Paris.
+The app was redesigned in December 2026; the videos still show the first version (same data, same method, older screens).
 
 ---
 
@@ -21,45 +22,41 @@ The 3-minute walkthrough follows casual dining from the headline numbers to a si
 A chain with 500 locations gets thousands of reviews a month. Reading them doesn't scale, and an average star rating
 doesn't say what to fix. PlaceSignal answers the questions an insights or operations team would actually ask:
 
-| Question | What PlaceSignal shows |
-|---|---|
-| What costs us the most stars? | Each issue ranked by how often it comes up × how many stars it costs, and what fixing it is worth |
-| What changed, and when? | Complaints that jumped after a specific month, found in the data with no date given to it |
-| Who already does it better? | Every brand side by side, and where each one is criticised more or less than its competitors |
-| Is it everywhere or just here? | Countries, areas and single places compared with the rest, with a significance test |
-| Is it real or just noise? | Every change against the period before is tested; colour means real, grey means noise |
-| Show me. | One click from any number to the reviews behind it, in five languages, with the key phrases highlighted |
+| Page | Question | What it shows |
+|---|---|---|
+| **Priorities** | Where should I act first? | Brands and countries ranked by how far they sit below others in the same country, those with a known reason on top |
+| **Reasons** | What is going wrong there? | Complaints and praise against others in the same country, who gets each one most, and the reviews with the sentences marked |
+| **Places** | Which places exactly? | Every place against others of the same brand in the same country, in a list and on a map |
+| **My report** | What do I tell others? | Charts and answers you kept; they work themselves out again on new data and say what moved |
+
+A gap is called clear only when it is larger than chance would explain. The rest is shown in grey, and the app says so.
 
 ## What's in the app
 
-- **An executive summary** ("In short"), the key numbers with their change, and the findings, each with a hover note on
-  exactly how it was found.
-- **Ask in plain words**: "Which brand has the lowest rating?", "and in Germany?", "over time". The answer is a sentence,
-  a chart and the table, and the controls under it let you rebuild the chart by hand. Every number is computed from the
-  reviews; a model, when one is running locally, only translates the question and can never write a number.
-- **Studies you come back to**: pin any answer to a named study. Each time you open it the answers are worked out again
-  and it tells you what moved since you saved them. Open the example study to see it on the demo data.
-- **A full report in six tabs**: what stands out, every star level and the trend, likes and dislikes in customers' own
-  words, a competitor benchmark, and the best, weakest and fastest-falling places.
-- **Search anything** (⌘K): a place, a brand, a city. A place's page shows how it compares with its peers, what to fix
-  first, and its latest reviews.
-- **Evidence everywhere**: full-text search across reviews, saved findings that become a printable report, CSV export.
-- **Works on a phone**, and every view has its own link.
+- **An assistant on every page.** It sums up what you see and answers questions in plain words with one of 19 ready-made charts.
+  A local AI may only choose the chart and reword the result. Every figure is computed, its text is checked against the facts, and
+  a text that breaks a rule is not shown. The rules are there to read in the app.
+- **It says what it can't answer**: profit, staffing or forecasts are not in reviews, and an unknown name is called unknown.
+- **Everything is clickable**: a bar opens the places or reviews behind it, filters stay with you from page to page, and every
+  view has its own link.
+- **What changed, and when**: complaints that jumped after a specific month, found in the data with no date given to it.
+- **How well each topic is read** is shown next to the topic, measured per topic.
+- **Search anything** (⌘K), full-text search inside reviews in five languages, CSV export, printable report, and a phone layout.
 
 ## Screenshots
 
 | | |
 |---|---|
-| ![What stands out](screenshots/01-what-stands-out.png) **What stands out**: the summary, key numbers with their change, findings | ![How it is found](screenshots/02-how-it-is-found.png) **Method on hover**: how each finding was found, in plain words |
-| ![Dislikes](screenshots/03-dislikes.png) **Dislikes**: what each issue costs, what fixing it is worth, customers' words | ![Benchmark](screenshots/04-benchmark.png) **Benchmark**: brands side by side, strengths and weaknesses |
-| ![One place](screenshots/06-place-profile.png) **One place**: vs peers and the period before, what to fix first | ![The reviews behind it](screenshots/07-reviews.png) **Evidence**: the reviews behind a finding, its timeline, text search |
-| ![Map](screenshots/08-map.png) **Map**: every location by rating; here, the biggest drops first | ![Real Paris data](screenshots/09-real-paris-open-data.png) **Real data**: 14,500 Paris restaurants from open data |
+| ![Priorities](screenshots/01-priorities.png) **Priorities**: where to act first, with the reasons | ![The assistant](screenshots/02-assistant.png) **The assistant**: a question, answered with a computed chart |
+| ![Reasons](screenshots/03-reasons.png) **Reasons**: what goes wrong there, compared with elsewhere | ![Every topic](screenshots/04-every-topic.png) **Everyone, every topic**: what stands out, in colour |
+| ![Places](screenshots/05-places.png) **Places**: a fair ranking, as a list and on a map | ![One place](screenshots/06-one-place.png) **One place**: against similar ones, and what to look at first |
+| ![My report](screenshots/07-my-report.png) **My report**: saved answers that say what moved | ![Real Paris data](screenshots/08-real-paris-open-data.png) **Real data**: 14,500 Paris restaurants from open data |
 
-<p align="center"><img src="screenshots/10-phone.png" alt="PlaceSignal on a phone" width="760"></p>
+<p align="center"><img src="screenshots/09-phone.png" alt="PlaceSignal on a phone" width="760"></p>
 
-## One video per industry
+## One video per industry (first version of the app)
 
-Same app, same method, a different story in each. Each runs under two minutes.
+Same data, same method, a different story in each. Each runs under two minutes.
 
 | Industry | What the analysis finds | Video |
 |---|---|---|
@@ -89,8 +86,10 @@ Same app, same method, a different story in each. Each runs under two minutes.
 - **It finds what nobody was tracking.** Asked what customers mention outside the standard topics, the small model surfaced heat and
   missing air conditioning: only 19 reviews, but when it comes up the rating drops from 4.6★ to 3.1★. A small sample,
   so a lead to check rather than a conclusion, and one that is invisible in a fixed topic list.
-- **It writes the summary, and can't make numbers up.** A one-click summary for a manager, written by the local model.
-  Every number in it is checked against the data; an answer with an invented number is rejected.
+- **It writes the summary under rules.** Eight rules, six of them tested in code: no number or name that isn't in the facts, no
+  cause and effect, no promises, no certainty where chance is possible. The demo shows texts written ahead by Qwen 4 (35B) on my Mac mini.
+- **It finds the right chart.** On 45 test questions, with slang, typos, French and German, the assistant picked the right chart, topic and
+  scope 43 times with the local AI and 31 times without (the live demo). I tuned it on part of those questions, so expect less on new ones.
 
 ## Built to run inside a company
 
@@ -120,14 +119,13 @@ Same app, same method, a different story in each. Each runs under two minutes.
 ## How it works
 
 - **Statistics first, words second.** Every number is computed (rates with Wilson intervals, review-weighted averages with 95%
-  intervals, a ranking that doesn't reward a handful of lucky reviews, Welch tests for regional gaps, step-change
+  intervals, fair comparisons that count each place once, tests that allow for many comparisons at a time, step-change
   detection for "what changed when"). The sentences are written from those numbers and checked against them.
 - **Review analysis in five languages**, by a transparent rule set or by the local AI model. Both are scored against
   labelled text, per topic, because a reader with a good overall score can still badly miscount a topic.
 - **No servers, no paid services.** A static web app (React, TypeScript, MapLibre, ECharts), a Python data pipeline and
   an open-source model through Ollama. Running cost: €0.
-- **Tested.** Unit tests for every metric, an end-to-end test suite of the main journeys, and the videos themselves are
-  recorded by scripts, so they can be re-made after any change.
+- **Tested.** Unit tests for every metric, an end-to-end test suite of the main journeys, and accessibility checks on every page.
 
 ## Judgement calls
 
@@ -138,7 +136,7 @@ The choices that shaped it, because the method matters more than the screens:
 - **The model reads, code counts.** The local model is better at spotting complaints but miscounts some topics, so it
   never produces a number. Every figure is computed and every sentence is checked against it.
 - **Uncertainty is shown, not hidden.** Small samples are flagged and ranked conservatively, so a shop with three
-  five-star reviews doesn't top the league table.
+  five-star reviews is not ranked at all.
 - **Data used within its rights.** No scraping; datasets with the wrong licence (e.g. academic-only) were rejected,
   and the app refuses to export or publish anything a source doesn't allow.
 - **€0 by design.** A static site, open data and an open-source model, so the whole thing runs without a budget line,
