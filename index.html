@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PlaceSignal — videos</title>
+<title>PlaceSignal: which places to fix first</title>
 <meta name="description" content="PlaceSignal: which places to fix first, what to fix there, and how sure we can be. Live demo and walkthrough videos. A personal project by Petr Shovoldaev.">
 <meta property="og:title" content="PlaceSignal — customer experience intelligence">
 <meta property="og:description" content="Fair comparisons between places, what customers complain about there, and the evidence behind every number. Try it live.">
@@ -25,7 +25,7 @@
   .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
   .note { display:inline-block; margin-top:16px; background:var(--amberbg); color:var(--amber); border-radius:999px; padding:6px 14px; font-size:14px; }
   .hero { margin-top:28px; background:var(--paper); border-radius:20px; padding:10px; box-shadow:0 0 0 1px var(--rule), 0 12px 40px rgb(20 25 31 / .08); }
-  video { width:100%; display:block; border-radius:14px; background:#000; aspect-ratio:16/9; }
+  video { width:100%; display:block; border-radius:14px; background:#000; aspect-ratio:16/10; }
   .hero p { margin:10px 8px 4px; color:var(--slate); font-size:14px; }
   h2 { font-size:24px; margin:48px 0 6px; letter-spacing:-0.01em; }
   .sub { color:var(--slate); margin:0 0 18px; }
@@ -57,11 +57,14 @@
     <video controls preload="metadata" playsinline poster="videos/posters/placesignal-overview.jpg">
       <source src="videos/placesignal-overview.mp4" type="video/mp4">
     </video>
-    <p><b>First version of the app:</b> it was redesigned in December 2026, new videos will follow. The walkthrough: casual dining from the headline numbers to a single restaurant, a quick tour of other industries, and real places in Paris.</p>
+    <p>The walkthrough: casual dining, from where to act first to a single restaurant and its reviews, the assistant and its rules, two more industries, and real places in Paris.</p>
   </section>
 
+  <h2>On real data: is it the brand, or the dealer?</h2>
+  <p class="sub" style="max-width:70ch">I compared about 1,900 car dealerships in four European countries. Brand and country explain only about 18% of the differences in customer rating; the rest is the dealer, its area and chance. <a href="case-study.html" style="color:var(--signal)">Read the case study</a> (a one-minute read, no brand names).</p>
+
   <h2>One video per industry</h2>
-  <p class="sub">Same app, same method, a different story in each. Under two minutes each.</p>
+  <p class="sub">Same app, same method, a different story in each. A minute and a quarter each.</p>
   <div class="grid" id="grid"></div>
 
   <div class="links">
@@ -73,16 +76,16 @@
 </main>
 <script>
   const V = [
-    ['restaurants', 'Casual dining', 'Price and portions cost the most stars; one burger chain\'s complaints jumped after its price rise.'],
-    ['fast_food', 'Fast food', 'Self-order kiosks: faster queues, but more wrong orders. A trade-off, found on its own.'],
-    ['fine_dining', 'Fine dining', 'Cuisine complaints jumped at one group after its head chef left; a price rise at another.'],
-    ['hotels', 'Hotels', 'A renovation that cost guests their sleep, then paid off.'],
-    ['automotive', 'Car dealerships', 'Poor updates and follow-up cost the most stars; a delivery problem at one brand.'],
-    ['supermarkets', 'Supermarkets', 'Self-checkout: shorter queues, angrier machines; a supply problem that came and went.'],
-    ['fashion', 'Fashion boutiques', 'A stricter returns policy and what it cost; click & collect before and after the fix.'],
-    ['gyms', 'Gyms', 'Cancelling a membership is the worst experience; new contract terms made it worse.'],
-    ['beauty', 'Beauty salons', 'Running late costs the most stars; pressure to buy jumped after new sales targets.'],
-    ['barbers', 'Barbers', 'Haircut quality costs the most stars; online booking ended the walk-in queues.'],
+    ['restaurants', 'Casual dining', 'Staff attitude holds one chain back in France; another\'s price complaints jump from March 2025.'],
+    ['fast_food', 'Fast food', 'Better queues, more wrong orders: a trade-off at one chain. At another, delivery complaints jump.'],
+    ['fine_dining', 'Fine dining', 'One group\'s meals drag on in Germany; cuisine complaints jump at another from June 2025.'],
+    ['hotels', 'Hotels', 'Noise and sleep at one group, from the month the complaints started; better check-in at another, but more complaints about its staff.'],
+    ['automotive', 'Car dealerships', 'Waiting time at the workshop puts one brand\'s German dealers first in line; a delivery problem that came and went.'],
+    ['supermarkets', 'Supermarkets', 'Self-checkout: shorter queues, more complaints about the machines. And a loyalty scheme that landed badly.'],
+    ['fashion', 'Fashion boutiques', 'Returns and exchanges at one label since September 2025; click & collect trouble that was fixed.'],
+    ['gyms', 'Gyms', 'Crowding at peak times; an app problem that was fixed, and cancellation complaints that weren\'t.'],
+    ['beauty', 'Beauty salons', 'Salons running late in Spain; complaints about pressure to buy jump at one chain from June 2025.'],
+    ['barbers', 'Barbers', 'Waiting time in Italy; price complaints jump at one chain from September 2025.'],
   ]
   const grid = document.getElementById('grid')
   for (const [id, title, text] of V) {

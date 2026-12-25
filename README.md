@@ -13,7 +13,8 @@ a manager can act on.
 
 ▶ **[Try the app live](https://pandasandchill.github.io/placesignal-showcase/app/)** (best on a laptop) ·
 **[Watch the videos](https://pandasandchill.github.io/placesignal-showcase/)** (no download, no ads).
-The app was redesigned in December 2026; the videos still show the first version (same data, same method, older screens).
+The 3-minute walkthrough goes from where to act first to a single restaurant and its reviews, then the assistant and its rules, more
+industries and real places in Paris.
 
 ---
 
@@ -54,22 +55,29 @@ A gap is called clear only when it is larger than chance would explain. The rest
 
 <p align="center"><img src="screenshots/09-phone.png" alt="PlaceSignal on a phone" width="760"></p>
 
-## One video per industry (first version of the app)
+## On real data: is it the brand, or the dealer?
 
-Same data, same method, a different story in each. Each runs under two minutes.
+I compared about 1,900 car dealerships in France, Germany, Spain and the UK. **Brand and country explain only about 18% of the
+differences in customer rating.** The rest is the dealer itself, its area and chance, so a brand average hides most of what a network
+could act on. [Read the case study](https://pandasandchill.github.io/placesignal-showcase/case-study.html): how it was worked out, and what
+it can't tell you. No brand names, ratings or reviews are published.
+
+## One video per industry
+
+Same app, same method, a different story in each. A minute and a quarter each.
 
 | Industry | What the analysis finds | Video |
 |---|---|---|
-| Car dealerships | Poor updates and follow-up cost the most stars; delivery complaints spiked at one brand from March 2024 | [▶ automotive](videos/industry-automotive.mp4) |
-| Casual dining | Price and portions cost the most stars; one burger chain's complaints jumped after its price rise, and who to learn from | [▶ restaurants](videos/industry-restaurants.mp4) |
-| Fast food | Self-order kiosks: faster queues, but more wrong orders. A trade-off, found on its own | [▶ fast food](videos/industry-fast_food.mp4) |
-| Fine dining | Cuisine complaints jumped at one group after its head chef left; a price rise at another | [▶ fine dining](videos/industry-fine_dining.mp4) |
-| Supermarkets | Self-checkout: shorter queues, angrier machines; a supply problem that came and went | [▶ supermarkets](videos/industry-supermarkets.mp4) |
-| Fashion | A stricter returns policy and what it cost; click & collect, before and after the fix | [▶ fashion](videos/industry-fashion.mp4) |
-| Hotels | A renovation that cost guests their sleep, then paid off | [▶ hotels](videos/industry-hotels.mp4) |
-| Gyms | Cancelling a membership is the worst experience; new contract terms at one chain made it worse | [▶ gyms](videos/industry-gyms.mp4) |
-| Beauty salons | Running late costs the most stars; complaints about pressure to buy jumped at one chain after its new sales targets | [▶ beauty](videos/industry-beauty.mp4) |
-| Barbers | Haircut quality costs the most stars; online booking ended the walk-in queues at one chain, a price rise hurt another | [▶ barbers](videos/industry-barbers.mp4) |
+| Casual dining | Staff attitude holds one chain back in France; another's price complaints jump from March 2025. | [▶ restaurants](videos/industry-restaurants.mp4) |
+| Fast food | Better queues, more wrong orders: a trade-off at one chain. At another, delivery complaints jump. | [▶ fast food](videos/industry-fast_food.mp4) |
+| Fine dining | One group's meals drag on in Germany; cuisine complaints jump at another from June 2025. | [▶ fine dining](videos/industry-fine_dining.mp4) |
+| Hotels | Noise and sleep at one group, from the month the complaints started; better check-in at another, but more complaints about its staff. | [▶ hotels](videos/industry-hotels.mp4) |
+| Car dealerships | Waiting time at the workshop puts one brand's German dealers first in line; a delivery problem that came and went. | [▶ automotive](videos/industry-automotive.mp4) |
+| Supermarkets | Self-checkout: shorter queues, more complaints about the machines. And a loyalty scheme that landed badly. | [▶ supermarkets](videos/industry-supermarkets.mp4) |
+| Fashion boutiques | Returns and exchanges at one label since September 2025; click & collect trouble that was fixed. | [▶ fashion](videos/industry-fashion.mp4) |
+| Gyms | Crowding at peak times; an app problem that was fixed, and cancellation complaints that weren't. | [▶ gyms](videos/industry-gyms.mp4) |
+| Beauty salons | Salons running late in Spain; complaints about pressure to buy jump at one chain from June 2025. | [▶ beauty](videos/industry-beauty.mp4) |
+| Barbers | Waiting time in Italy; price complaints jump at one chain from September 2025. | [▶ barbers](videos/industry-barbers.mp4) |
 
 ## AI that costs nothing to run
 
@@ -111,7 +119,7 @@ Same data, same method, a different story in each. Each runs under two minutes.
   official hygiene inspections (Alim'confiance), plus barbers, hair salons and car dealerships. Open data has no
   ratings, and the app says so instead of inventing them.
 - On my own computer, a collector built into the app adds real Google ratings and reviews (official API, my own key, free
-  tier), with live progress and filtered erase. That data stays private: it is never published, and it isn't in this
+  tier), with live progress and filtered erase. That data stays private: apart from the one general finding above, nothing from it is published, and it isn't in this
   repository or in these videos. In a company, the same pipeline would read the business's own feedback as it arrives.
 - Every source declares what it may be used for, and the app enforces it: data that can't be published can't be exported
   or deployed.

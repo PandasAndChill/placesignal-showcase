@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study: is it the brand, or the dealer? · PlaceSignal</title>
+<meta name="description" content="About 1,900 car dealerships in four European countries: brand and country explain only about 18% of the differences in customer rating.">
+<meta property="og:title" content="Is it the brand, or the dealer?">
+<meta property="og:description" content="About 1,900 car dealerships in four European countries: brand and country explain only about 18% of the differences in customer rating.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pandasandchill.github.io/placesignal-showcase/case-study.html">
+<meta property="og:image" content="https://pandasandchill.github.io/placesignal-showcase/videos/posters/placesignal-overview.jpg">
+<style>
+  :root { --bg:#eef1f3; --paper:#fff; --ink:#1c2228; --slate:#56606b; --mist:#616b75; --rule:#dce1e5; --signal:#3443c9; --amber:#8a5300; --amberbg:#fdf5e9; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#14181c; --paper:#1d2329; --ink:#eef1f3; --slate:#b3bcc4; --mist:#8a939c; --rule:#2c343c; --signal:#8f9bff; --amber:#f2c27b; --amberbg:#2e2618; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 16px 64px; }
+  .eyebrow { color:var(--signal); font-weight:600; font-size:14px; margin:0; }
+  h1 { font-size:clamp(32px, 6vw, 52px); line-height:1.04; letter-spacing:-0.02em; margin:8px 0 12px; max-width:18ch; }
+  .lead { color:var(--slate); font-size:18px; max-width:62ch; margin:0; }
+  .by { color:var(--slate); font-size:14px; margin-top:14px; }
+  .by a { color:var(--signal); text-decoration:none; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+  .note { display:inline-block; margin-top:16px; background:var(--amberbg); color:var(--amber); border-radius:999px; padding:6px 14px; font-size:14px; }
+  .hero { margin-top:28px; background:var(--paper); border-radius:20px; padding:10px; box-shadow:0 0 0 1px var(--rule), 0 12px 40px rgb(20 25 31 / .08); }
+  video { width:100%; display:block; border-radius:14px; background:#000; aspect-ratio:16/9; }
+  .hero p { margin:10px 8px 4px; color:var(--slate); font-size:14px; }
+  h2 { font-size:24px; margin:48px 0 6px; letter-spacing:-0.01em; }
+  .sub { color:var(--slate); margin:0 0 18px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); }
+  .card { background:var(--paper); border-radius:16px; padding:8px 8px 14px; box-shadow:0 0 0 1px var(--rule); }
+  .card video { border-radius:10px; }
+  .card h3 { font-size:16px; margin:12px 8px 2px; }
+  .card p { font-size:14px; color:var(--slate); margin:0 8px; }
+  .links { margin-top:48px; display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { display:inline-flex; align-items:center; height:44px; padding:0 18px; border-radius:999px; text-decoration:none; font-weight:600; font-size:15px; }
+  .primary { background:var(--ink); color:var(--bg); }
+  .ghost { box-shadow:inset 0 0 0 1px var(--rule); color:var(--ink); background:var(--paper); }
+  footer { margin-top:40px; color:var(--mist); font-size:13px; }
+
+  .wrap.text { max-width:760px; }
+  .text h1 { max-width:none; }
+  .text h2 { margin-top:40px; }
+  .text p, .text li { font-size:17px; line-height:1.65; }
+  .text ol, .text ul { padding-left:22px; } .text li { margin:8px 0; }
+  .bar { display:flex; height:64px; border-radius:14px; overflow:hidden; margin:22px 0 10px; font-weight:600; font-size:20px; }
+  .bar span { display:flex; align-items:center; padding:0 18px; }
+  .bar .a { width:18%; background:#3443c9; color:#fff; } .bar .b { width:82%; background:#cfd8df; color:#1c2228; }
+  .key { display:flex; justify-content:space-between; gap:24px; font-size:15px; color:var(--slate); margin:0; } .key span:last-child { text-align:right; }
+  .back { font-size:15px; } .back a { color:var(--signal); }
+</style>
+</head>
+<body>
+<main class="wrap text">
+  <p class="back"><a href="./">PlaceSignal</a> · case study on real data</p>
+  <h1>Is it the brand, or the dealer?</h1>
+  <p class="lead">I compared about 1,900 car dealerships in France, Germany, Spain and the United Kingdom. Brand and country explain only about 18% of the differences in their customer ratings.</p>
+  <figure style="margin:0">
+    <div class="bar" role="img" aria-label="18 percent brand and country, 82 percent everything else"><span class="a">18%</span><span class="b">82%</span></div>
+    <figcaption class="key"><span>brand and country</span><span>the dealer itself, its area, and chance</span></figcaption>
+  </figure>
+
+  <h2>Why it matters</h2>
+  <p>It is tempting to steer a network by brand averages: one target per brand, one ranking per country. When most of the difference sits below that level, the average hides both the dealers that need help and the ones worth learning from. The more useful comparison is each dealer against others of the same brand in the same country.</p>
+
+  <h2>How I worked it out</h2>
+  <ol>
+    <li><b>Data.</b> Published ratings of dealerships of nine car brands in large cities, collected with Google's official interface and my own key. Only dealers with 30 ratings or more count.</li>
+    <li><b>Fair comparison.</b> Each dealer is set against its own group: same brand, same country. Rating habits can differ from country to country, so one raw ranking across Europe could mislead.</li>
+    <li><b>The split.</b> I measured how much of the spread between dealers (the variance of their ratings) is explained by knowing the brand and the country. That is the 18%.</li>
+    <li><b>A second route.</b> A separate analysis script and the app share no code, and give the same figure.</li>
+  </ol>
+
+  <h2>What it can't tell you</h2>
+  <ul>
+    <li><b>Not why.</b> The other 82% holds the team, the building, the neighbourhood, the kind of customer, and plain chance. This analysis doesn't separate them.</li>
+    <li><b>Not every dealer.</b> It is a sample from large cities, found through search, not a full list of any network.</li>
+    <li><b>Not every customer.</b> People who leave a rating are not a cross-section of all customers.</li>
+  </ul>
+
+  <h2>Why there are no names here</h2>
+  <p>The ratings and reviews belong to Google and to the people who wrote them. They stay on my own computer: no ratings, no review text and no ranking of brands are published. In a company, the same analysis would run on its own feedback, with every name in it.</p>
+
+  <div class="links">
+    <a class="btn primary" href="app/">Try the app live</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/pshovoldaev/">Let's talk</a>
+  </div>
+  <footer>Petr Shovoldaev · data collected in November and December 2026 · a personal project, not affiliated with any employer; no employer data was used.</footer>
+</main>
+</body>
+</html>
