@@ -26,11 +26,11 @@ The app opens on real, official data: 335,000 places that serve food in the UK, 
 15 most like it (size, share of takeaways and pubs, mix of other chains).
 
 **Would the list have been right?** I made the same lists with the data as it was in early 2025 and looked at where the chains turned up
-afterwards: 614 first branches in a new area.
+afterwards: 607 first branches in a new area.
 
 | List | New areas found in its top fifth |
 |---|---|
-| Similar areas already have one | **46%** |
+| Similar areas already have one | **48%** |
 | Biggest areas first | 33% |
 | Luck | 20% |
 
