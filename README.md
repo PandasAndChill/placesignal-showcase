@@ -1,9 +1,9 @@
 # PlaceSignal
 
-**Which places to fix first, what to fix there, and how sure we can be.**
+**What customers miss, where, and how sure we can be.**
 
-PlaceSignal is for chains with many branches. It compares places fairly, finds what customers there complain about, and shows
-the reviews behind every number.
+A map shows you one place at a time. PlaceSignal compares thousands: what an area lacks, what customers complain about and praise,
+which places to fix first, and whether a difference is real or chance.
 I built it on my own, end to end, to show how I take a business question from raw customer feedback to an answer
 a manager can act on.
 
@@ -18,7 +18,32 @@ industries and real places in Paris.
 
 ---
 
-## The idea in one minute
+## On real data: which chain is missing where?
+
+[![Gaps in the UK](screenshots/10-gaps-uk.png)](https://pandasandchill.github.io/placesignal-showcase/app/)
+
+The app opens on real, official data: 335,000 places that serve food in the UK, 48 chains, 360 council areas. Each area is compared with the
+15 most like it (size, share of takeaways and pubs, mix of other chains).
+
+**Would the list have been right?** I made the same lists with the data as it was in early 2025 and looked at where the chains turned up
+afterwards: 614 first branches in a new area.
+
+| List | New areas found in its top fifth |
+|---|---|
+| Similar areas already have one | **46%** |
+| Biggest areas first | 33% |
+| Luck | 20% |
+
+**Where it fails:** for kinds of food (pizza, sushi, kebab) the same idea does not work. Areas that were short of one got fewer new places
+than areas that already had plenty. An empty spot is a question to ask customers, not a plan, and the app says so on the page.
+
+[Read how it was tested](https://pandasandchill.github.io/placesignal-showcase/where-next.html).
+
+Also real: when it is hard to eat out in Paris, from the opening hours of 6,700 places.
+
+---
+
+## The review analysis in one minute
 
 A chain with 500 locations gets thousands of reviews a month. Reading them doesn't scale, and an average star rating
 doesn't say what to fix. PlaceSignal answers the questions an insights or operations team would actually ask:
@@ -27,6 +52,7 @@ doesn't say what to fix. PlaceSignal answers the questions an insights or operat
 |---|---|---|
 | **Priorities** | Where should I act first? | Brands and countries ranked by how far they sit below others in the same country, those with a known reason on top |
 | **Reasons** | What is going wrong there? | Complaints and praise against others in the same country, who gets each one most, and the reviews with the sentences marked |
+| **Gaps** | What is missing? | What customers often raise and rarely praise, and who does it best. On real places: chains and open moments an area lacks |
 | **Places** | Which places exactly? | Every place against others of the same brand in the same country, in a list and on a map |
 | **My report** | What do I tell others? | Charts and answers you kept; they work themselves out again on new data and say what moved |
 
@@ -51,6 +77,7 @@ A gap is called clear only when it is larger than chance would explain. The rest
 | ![Priorities](screenshots/01-priorities.png) **Priorities**: where to act first, with the reasons | ![The assistant](screenshots/02-assistant.png) **The assistant**: a question, answered with a computed chart |
 | ![Reasons](screenshots/03-reasons.png) **Reasons**: what goes wrong there, compared with elsewhere | ![Every topic](screenshots/04-every-topic.png) **Everyone, every topic**: what stands out, in colour |
 | ![Places](screenshots/05-places.png) **Places**: a fair ranking, as a list and on a map | ![One place](screenshots/06-one-place.png) **One place**: against similar ones, and what to look at first |
+| ![Needs](screenshots/11-gaps-reviews.png) **Gaps in reviews**: often raised, too rarely praised | ![Paris](screenshots/12-gaps-paris.png) **Gaps in Paris**: when little is open |
 | ![My report](screenshots/07-my-report.png) **My report**: saved answers that say what moved | ![Real Paris data](screenshots/08-real-paris-open-data.png) **Real data**: 14,500 Paris restaurants from open data |
 
 <p align="center"><img src="screenshots/09-phone.png" alt="PlaceSignal on a phone" width="760"></p>
@@ -63,6 +90,8 @@ could act on. [Read the case study](https://pandasandchill.github.io/placesignal
 it can't tell you. No brand names, ratings or reviews are published.
 
 ## One video per industry
+
+Recorded before the Gaps page was added.
 
 Same app, same method, a different story in each. A minute and a quarter each.
 

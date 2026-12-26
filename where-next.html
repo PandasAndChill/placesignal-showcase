@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study: where will a chain open next? · PlaceSignal</title>
+<meta name="description" content="334,724 places in the UK's official food register: a simple comparison of similar areas put 46% of later openings in its top fifth. For kinds of food it failed.">
+<meta property="og:title" content="Where will a chain open next?">
+<meta property="og:description" content="334,724 places in the UK's official food register: a simple comparison of similar areas put 46% of later openings in its top fifth. For kinds of food it failed.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://pandasandchill.github.io/placesignal-showcase/where-next.html">
+<meta property="og:image" content="https://pandasandchill.github.io/placesignal-showcase/screenshots/10-gaps-uk.png">
+<style>
+  :root { --bg:#eef1f3; --paper:#fff; --ink:#1c2228; --slate:#56606b; --mist:#616b75; --rule:#dce1e5; --signal:#3443c9; --amber:#8a5300; --amberbg:#fdf5e9; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#14181c; --paper:#1d2329; --ink:#eef1f3; --slate:#b3bcc4; --mist:#8a939c; --rule:#2c343c; --signal:#8f9bff; --amber:#f2c27b; --amberbg:#2e2618; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:1100px; margin:0 auto; padding:40px 16px 64px; }
+  .eyebrow { color:var(--signal); font-weight:600; font-size:14px; margin:0; }
+  h1 { font-size:clamp(32px, 6vw, 52px); line-height:1.04; letter-spacing:-0.02em; margin:8px 0 12px; max-width:18ch; }
+  .lead { color:var(--slate); font-size:18px; max-width:62ch; margin:0; }
+  .by { color:var(--slate); font-size:14px; margin-top:14px; }
+  .by a { color:var(--signal); text-decoration:none; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+  .note { display:inline-block; margin-top:16px; background:var(--amberbg); color:var(--amber); border-radius:999px; padding:6px 14px; font-size:14px; }
+  .hero { margin-top:28px; background:var(--paper); border-radius:20px; padding:10px; box-shadow:0 0 0 1px var(--rule), 0 12px 40px rgb(20 25 31 / .08); }
+  video { width:100%; display:block; border-radius:14px; background:#000; aspect-ratio:16/9; }
+  .hero p { margin:10px 8px 4px; color:var(--slate); font-size:14px; }
+  h2 { font-size:24px; margin:48px 0 6px; letter-spacing:-0.01em; }
+  .sub { color:var(--slate); margin:0 0 18px; }
+  .grid { display:grid; gap:16px; grid-template-columns:repeat(auto-fill, minmax(300px, 1fr)); }
+  .card { background:var(--paper); border-radius:16px; padding:8px 8px 14px; box-shadow:0 0 0 1px var(--rule); }
+  .card video { border-radius:10px; }
+  .card h3 { font-size:16px; margin:12px 8px 2px; }
+  .card p { font-size:14px; color:var(--slate); margin:0 8px; }
+  .links { margin-top:48px; display:flex; flex-wrap:wrap; gap:12px; }
+  .btn { display:inline-flex; align-items:center; height:44px; padding:0 18px; border-radius:999px; text-decoration:none; font-weight:600; font-size:15px; }
+  .primary { background:var(--ink); color:var(--bg); }
+  .ghost { box-shadow:inset 0 0 0 1px var(--rule); color:var(--ink); background:var(--paper); }
+  footer { margin-top:40px; color:var(--mist); font-size:13px; }
+
+  .wrap.text { max-width:760px; }
+  .text h1 { max-width:none; }
+  .text h2 { margin-top:40px; }
+  .text p, .text li { font-size:17px; line-height:1.65; }
+  .text ol, .text ul { padding-left:22px; } .text li { margin:8px 0; }
+  .bar { display:flex; height:64px; border-radius:14px; overflow:hidden; margin:22px 0 10px; font-weight:600; font-size:20px; }
+  .bar span { display:flex; align-items:center; padding:0 18px; }
+  .bar .a { width:18%; background:#3443c9; color:#fff; } .bar .b { width:82%; background:#cfd8df; color:#1c2228; }
+  .key { display:flex; justify-content:space-between; gap:24px; font-size:15px; color:var(--slate); margin:0; } .key span:last-child { text-align:right; }
+  .bars { margin:24px 0 10px; } .bars div { display:grid; grid-template-columns:minmax(120px,210px) 1fr 52px; gap:14px; align-items:center; margin:10px 0; font-size:16px; }
+  .bars i { display:block; height:26px; border-radius:7px; } .bars b { text-align:right; font-size:19px; }
+  table { border-collapse:collapse; width:100%; font-size:16px; margin:16px 0; } th, td { text-align:left; padding:8px 10px 8px 0; border-bottom:1px solid var(--rule); } th { font-weight:600; color:var(--slate); font-size:14px; } td+td, th+th { text-align:right; font-variant-numeric:tabular-nums; }
+  .back { font-size:15px; } .back a { color:var(--signal); }
+</style>
+</head>
+<body>
+<main class="wrap text">
+  <p class="back"><a href="./">PlaceSignal</a> · case study on real, public data</p>
+  <h1>Where will a chain open next?</h1>
+  <p class="lead">I listed the places where each of 48 chains in the UK seemed to be missing, using only what was known in early 2025. Then I looked at where they went.</p>
+  <figure style="margin:0">
+    <div class="bars" role="img" aria-label="Share of new areas found in the top fifth of each list: similar areas already have one 46 percent, biggest areas first 33 percent, luck 20 percent">
+      <div><span>Similar areas have one</span><i style="width:92%;background:#3443c9"></i><b>46%</b></div>
+      <div><span>Biggest areas first</span><i style="width:66%;background:#8b95e0"></i><b>33%</b></div>
+      <div><span>Luck</span><i style="width:40%;background:#b9c3cb"></i><b>20%</b></div>
+    </div>
+    <figcaption class="key"><span>Share of 614 first branches in a new area that were in the top fifth of the list</span></figcaption>
+  </figure>
+
+  <h2>The question</h2>
+  <p>A map shows what is there. For a chain, a landlord or a competitor, the interesting part is what isn't. But an empty spot alone means little: a village has no Popeyes for a good reason. So the question is: which areas lack something that areas just like them have?</p>
+
+  <h2>What I did</h2>
+  <ol>
+    <li>Took the official food hygiene register: every place that serves food has to be in it. 334,724 places in 360 council areas.</li>
+    <li>Recognised 48 chains from the registered names, including owners such as “Kylu Limited t/a McDonald's”. One in eight “Popeyes” turned out to be somebody else's fish bar or pizza shop, so those are left out.</li>
+    <li>Compared each area with the 15 most like it: similar number of places, share of takeaways and pubs, and mix of the other chains.</li>
+    <li>Ranked the areas without a chain by how many of those 15 have it.</li>
+    <li>Tested it: made the lists with places registered before early 2025 only, and checked the openings since.</li>
+  </ol>
+
+  <h2>What came out</h2>
+  <p>The list beat “biggest areas first” for 24 of the 29 chains with enough openings to test. The lead of about 14 points is more than chance would give (95% range: 9 to 18). It adds nothing for chains that are already almost everywhere, such as McDonald's. Five of the 29:</p>
+  <table>
+    <thead><tr><th>Chain</th><th>New areas</th><th>In this list's top fifth</th><th>Biggest first</th></tr></thead>
+    <tbody><tr><td>Black Sheep Coffee</td><td>23</td><td>17</td><td>9</td></tr><tr><td>GAIL's</td><td>15</td><td>11</td><td>5</td></tr><tr><td>Popeyes</td><td>45</td><td>28</td><td>21</td></tr><tr><td>Papa Johns</td><td>40</td><td>16</td><td>9</td></tr><tr><td>McDonald's</td><td>20</td><td>4</td><td>6</td></tr></tbody>
+  </table>
+
+  <h2>Where it failed</h2>
+  <p>The same idea should work for kinds of food: an area short of sushi or fish and chips should attract more of it. The opposite happened. Areas with few places of a kind got about 25 new ones per 100 usual; areas that already had plenty got 52. A gap in a market can simply mean that people there want something else. The app says so on the page, next to the list.</p>
+
+  <h2>What it can't tell you</h2>
+  <ul>
+    <li>Why a chain is absent. Rents, free sites, franchise contracts and plans already made are not in the register.</li>
+    <li>Whether opening there would pay. The test shows where chains went, not whether they were right.</li>
+    <li>Everything: a branch under an unusual name is missed, a change of owner looks like an opening, and places that have closed are no longer listed.</li>
+    <li>The exact opening date. The register numbers places in order, so “since early 2025” comes from that order.</li>
+  </ul>
+
+  <h2>Try it</h2>
+  <p>Pick a chain or a town in <a href="app/" style="color:var(--signal)">the live app</a>, and open a row to see which areas it was compared with.</p>
+  <div class="links"><a class="btn primary" href="app/">Open the app</a><a class="btn ghost" href="case-study.html">The other case study: brand or dealer?</a></div>
+  <footer>Contains public sector information licensed under the Open Government Licence v3.0. Source: Food Standards Agency, Food Hygiene Rating Scheme, downloaded 26 December 2026. A personal project by Petr Shovoldaev, not affiliated with any of the chains named.</footer>
+</main>
+</body>
+</html>
